@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- <html lang="en"> -->
+<head>
+    <!-- <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1 class="form-title">Doctor Appointment form</h1>
+    <hr color="red" size="5">
+    <img class="form-image" src="https://d26e3f10zvrezp.cloudfront.net/Gallery/09f40de3-6319-4d7b-9fa6-900860103e40-1024x1024.webp" alt="">
+    <form>
+        <label for="date">date:</label>
+        <input type="date" id="date" name="date" required><br><br>
+
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time" required><br><br>
+
+        <label for="gname">First Name:</label>
+        <input type="text" id="gname" name="gname" required>
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname" required><br><br>
+        <label for="gender">gender:</label>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label><br><br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="address">Address:</label>
+        <input type="text" id="city" name="address" placeholder="city" required>
+        <input type="text" id="state" name="address" placeholder="state" required><br><br> 
+       <label for="query">your query:</label>
+        <textarea name="query" id="query" cols="40" rows="4"></textarea>
+        <div style="clear: both;"></div>
+        <label for="appointment type">Appointment Type:</label>
+ <p>Select which appointment type(s) you require</p>
+
+<input type="checkbox" id="cervix" name="appointment">
+<label for="cervix">Cervix checkup</label><br>
+
+<input type="checkbox" id="heart" name="appointment">
+<label for="heart">Heart checkup</label><br>
+
+<input type="checkbox" id="eye" name="appointment">
+<label for="eye">Eye check-up</label><br>
+
+<input type="checkbox" id="hearing" name="appointment">
+<label for="hearing">Hearing Test</label><br><br>
+        <input type="submit" value="Send">
+    </form>
+</body>
+</html>
